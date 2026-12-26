@@ -3,7 +3,7 @@ package com.kraemer.solid;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-import com.kraemer.solid.dpi.NotificacaoMensagem;
+import com.kraemer.solid.dip.NotificacaoMensagem;
 import com.kraemer.solid.isp.Impressao;
 import com.kraemer.solid.lsp.Cachorro;
 import com.kraemer.solid.lsp.Gato;

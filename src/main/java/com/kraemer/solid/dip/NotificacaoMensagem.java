@@ -1,4 +1,4 @@
-package com.kraemer.solid.dpi;
+package com.kraemer.solid.dip;
 
 public class NotificacaoMensagem {
     public void enviarMensagem() {
